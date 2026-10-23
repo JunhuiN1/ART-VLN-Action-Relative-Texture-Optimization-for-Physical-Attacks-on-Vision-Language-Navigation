@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use ART-VLN in your research, please cite this work."
+title: "ART-VLN: Action-Relative Texture Optimization for Physical Attacks on Vision--Language Navigation"
+type: article
+authors:
+  - family-names: Ni
+    given-names: Junhui
+  - family-names: Zhang
+    given-names: Ximin
+  - family-names: Chen
+    given-names: Jinyin
+    email: chenjinyin@zjut.edu.cn
+abstract: >-
+  ART-VLN is an action-relative physical adversarial-texture framework for
+  vision-language navigation. It combines differentiable observation
+  construction, photometric and viewpoint transformations, staged
+  expectation-over-transformation optimization, and cross-transformation
+  action consistency.

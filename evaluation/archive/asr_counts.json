@@ -1,0 +1,47 @@
+[
+  {
+    "experiment": "CMA-to-NaVid",
+    "clean_unique_ids": 458,
+    "attack_unique_ids": 1832,
+    "common_ids": 458,
+    "clean_successes": 150,
+    "clean_success_attack_failure": 102,
+    "asr_percent": 68
+  },
+  {
+    "experiment": "DAS CMA-to-NaVid",
+    "clean_unique_ids": 458,
+    "attack_unique_ids": 1830,
+    "common_ids": 458,
+    "clean_successes": 150,
+    "clean_success_attack_failure": 93,
+    "asr_percent": 62
+  },
+  {
+    "experiment": "DCVLN-to-NaVid",
+    "clean_unique_ids": 458,
+    "attack_unique_ids": 1832,
+    "common_ids": 458,
+    "clean_successes": 150,
+    "clean_success_attack_failure": 99,
+    "asr_percent": 66
+  },
+  {
+    "experiment": "NaVid-to-NaVid",
+    "clean_unique_ids": 458,
+    "attack_unique_ids": 1833,
+    "common_ids": 457,
+    "clean_successes": 149,
+    "clean_success_attack_failure": 89,
+    "asr_percent": 59.7315
+  },
+  {
+    "experiment": "UniNaVid-to-NaVid",
+    "clean_unique_ids": 458,
+    "attack_unique_ids": 1507,
+    "common_ids": 133,
+    "clean_successes": 42,
+    "clean_success_attack_failure": 22,
+    "asr_percent": 52.381
+  }
+]

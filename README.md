@@ -68,6 +68,8 @@ For each state, the source policy first processes the clean observation and navi
 
 ## Results
 
+The [offline evaluation utilities](evaluation/README.md) compute paired ASR and compare navigation metrics from completed runs. The package includes a runnable example with synthetic episodes. Archived counts are provided separately and are not the final 16-pair results.
+
 The evaluation covers same-model attacks, non-matching source–target transfer, photometric and geometric variation, component ablations, action redistribution, paired trajectories, and a physical quadruped-robot demonstration.
 
 ### Main quantitative findings
